@@ -1,0 +1,29 @@
+
+# Compiled binaries
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.so
+
+# Debug files
+*.pdb
+*.ilk
+
+# Build directories
+build/
+bin/
+obj/
+
+# IDE
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.log
