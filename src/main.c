@@ -2,13 +2,20 @@
 
 int main(void)
 {
-    int breathingRate = 16;
-    double temperature = 36.5;
-    char deviceType = 'A';
+    int breathingRate = 22;
 
-    printf("Breathing Rate: %d breaths/min\n", breathingRate);
-    printf("Temperature: %.1f C\n", temperature);
-    printf("Sensor Type: %c\n", deviceType);
+    if(breathingRate > 25)
+    {
+        printf("Critical: Very high breathing rate!\n");
+    }
+    else if(breathingRate > 20)
+    {
+        printf("Warning: High breathing rate!\n");
+    }
+    else
+    {
+        printf("Breathing rate is normal.\n");
+    }
 
     return 0;
 }
